@@ -44,5 +44,5 @@ db = { workspace = true }
 # Unlike `agent` and `mcp`, no `[tool.ty.src] exclude` for the workflows other capabilities vendor
 # into `src/worker/`: without `code-quality`, this is the only type check they get.
 [tool.ty.environment]
-python-version = "3.14"
+python-version = "3.12"
 
